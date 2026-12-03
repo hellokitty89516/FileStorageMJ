@@ -21,7 +21,12 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-
+        try {
+            createFile();
+            readFile();
+        } catch (IOException e) {
+            Log.d("EEEEEEEEE", "IOExpection caught: " + e.toString());
+        }
     }
 
     protected void createFile() throws IOException {
